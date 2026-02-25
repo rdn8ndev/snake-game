@@ -138,6 +138,27 @@ $(function() {
 
   $('#startBtn').on('click', start);
 
+  // On-screen arrow buttons
+  $('#arrow-buttons').on('click touchstart', '.arrow', function(e) {
+    e.preventDefault();
+    const dir = $(this).data('dir');
+    if (!running) start();
+    switch(dir) {
+      case 'up':
+        if (dy === 0) { dx = 0; dy = -1; }
+        break;
+      case 'down':
+        if (dy === 0) { dx = 0; dy = 1; }
+        break;
+      case 'left':
+        if (dx === 0) { dx = -1; dy = 0; }
+        break;
+      case 'right':
+        if (dx === 0) { dx = 1; dy = 0; }
+        break;
+    }
+  });
+
   // Initial draw
   placeFood();
   draw();

@@ -11,8 +11,16 @@
     <canvas id="gameCanvas" width="300" height="300"></canvas>
     <div id="score">Score: <span id="scoreVal">0</span></div>
     <div id="high">High: <span id="highVal">0</span></div>
-    <button id="startBtn">Start / Restart</button>
-    <p id="controls">Controls: Arrow keys or WASD</p>
+    <div id="controls-area">
+      <button id="startBtn">Start / Restart</button>
+      <p id="controls">Controls: Arrow keys, WASD, or on-screen arrows</p>
+      <div id="arrow-buttons">
+        <button class="arrow up" data-dir="up">▲</button>
+        <button class="arrow left" data-dir="left">◀</button>
+        <button class="arrow right" data-dir="right">▶</button>
+        <button class="arrow down" data-dir="down">▼</button>
+      </div>
+    </div>
   </div>
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
   <script src="script.js"></script>

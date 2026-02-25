@@ -42,3 +42,34 @@ button:hover {
   font-size: 0.9em;
   color: #888;
 }
+
+#arrow-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 50px);
+  grid-template-rows: repeat(3, 50px);
+  gap: 5px;
+  margin: 10px auto;
+  width: fit-content;
+}
+.arrow {
+  width: 50px;
+  height: 50px;
+  font-size: 1.5em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: #222;
+  color: #0f0;
+  border: 2px solid #0f0;
+  border-radius: 5px;
+}
+.arrow:hover {
+  background: #0f0;
+  color: #000;
+}
+.arrow.up { grid-column: 2; grid-row: 1; }
+.arrow.left { grid-column: 1; grid-row: 2; }
+.arrow.right { grid-column: 3; grid-row: 2; }
+.arrow.down { grid-column: 2; grid-row: 3; }
+
